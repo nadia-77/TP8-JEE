@@ -1,0 +1,17 @@
+ma\fst\studentapi\entity\Student.class
+ma\fst\studentapi\dto\StudentResponseDTO.class
+ma\fst\studentapi\service\CoursService.class
+ma\fst\studentapi\service\StudentService.class
+ma\fst\studentapi\mapper\CoursMapper.class
+ma\fst\studentapi\mapper\StudentMapper.class
+ma\fst\studentapi\exception\ResourceNotFoundException.class
+ma\fst\studentapi\StudentApiApplication.class
+ma\fst\studentapi\entity\Cours.class
+ma\fst\studentapi\controller\StudentController.class
+ma\fst\studentapi\dto\CoursResponseDTO.class
+ma\fst\studentapi\dto\StudentRequestDTO.class
+ma\fst\studentapi\dto\CoursRequestDTO.class
+ma\fst\studentapi\repository\StudentRepository.class
+ma\fst\studentapi\repository\CoursRepository.class
+ma\fst\studentapi\controller\CoursController.class
+ma\fst\studentapi\exception\GlobalExceptionHandler.class

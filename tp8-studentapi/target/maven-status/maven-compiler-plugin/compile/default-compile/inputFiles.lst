@@ -1,0 +1,17 @@
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\controller\CoursController.java
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\controller\StudentController.java
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\dto\CoursRequestDTO.java
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\dto\CoursResponseDTO.java
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\dto\StudentRequestDTO.java
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\dto\StudentResponseDTO.java
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\entity\Cours.java
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\entity\Student.java
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\exception\GlobalExceptionHandler.java
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\exception\ResourceNotFoundException.java
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\mapper\CoursMapper.java
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\mapper\StudentMapper.java
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\repository\CoursRepository.java
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\repository\StudentRepository.java
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\service\CoursService.java
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\service\StudentService.java
+C:\Users\lenovo\Desktop\tp8-studentapi\src\main\java\ma\fst\studentapi\StudentApiApplication.java
